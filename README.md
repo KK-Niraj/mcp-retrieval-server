@@ -1,5 +1,10 @@
 # mcp-retrieval-server
 
+[![tests](https://github.com/KK-Niraj/mcp-retrieval-server/actions/workflows/tests.yml/badge.svg)](https://github.com/KK-Niraj/mcp-retrieval-server/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.12-blue)
+![dependencies](https://img.shields.io/badge/runtime%20deps-none-brightgreen)
+![protocol](https://img.shields.io/badge/MCP-2025--06--18-informational)
+
 An MCP server that exposes document retrieval as tools, implemented against the
 [Model Context Protocol](https://modelcontextprotocol.io) specification
 `2025-06-18`. Pure standard library: no dependencies, no API keys, no network.
